@@ -1,3 +1,1 @@
-
-***
-[Download and more Info](https://tas2580.net/downloads/phpbb-privacyprotection/)
+[Download and more Info](https://tas2580.net/downloads/phpbb-privacyprotection/) - [Support](https://www.phpbb.de/community/viewtopic.php?f=149&t=241354)
