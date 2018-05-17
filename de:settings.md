@@ -1,4 +1,5 @@
 # Einstellungen
+Im Administrationsbereich kann man unter **Erweiterungen -> Privacy protection -> Einstellungen** die Einstellungen der Erweiterung verändern.
 
 ## Datenschutz-Einstellungen
 [[/images/settings/settings.png|Datenschutz-Einstellungen]]
