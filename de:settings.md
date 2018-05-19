@@ -28,4 +28,5 @@ Um IP Adressen nach einer bestimmten Zeit zu anonymisieren stelle **IP Adressen 
 * **Nur lesbare Beiträge**<br>Wähle aus ob Benutzer nur Beiträge runter laden können die sie auch im forum lesen dürfen oder ob auch Beiträge enthalten sein sollen die sich in Foren befinden in denen der Benutzer kein Leserecht hat.
 * **Ungeprüfte Beiträge**<br>Wähle aus ob Ungeprüfte Beiträge im Download enthalten sein sollen oder nicht.
 * **Gelöschte Beiträge**<br>Wähle aus ob als gelöscht markierte Beiträge im Download enthalten sein sollen oder nicht.
+
 Wer Daten im Profil runter laden darf, kann über das Rechtesystem eingestellt werden.
