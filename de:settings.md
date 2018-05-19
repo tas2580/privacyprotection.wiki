@@ -20,5 +20,7 @@ Im Administrationsbereich kann man unter **Erweiterungen -> Privacy protection -
 * **Automatisch anonymisieren**<br>Hier kann eine Zeit eingestellt werden nach der IP Adressen automatisch anonymisiert werden. Wähle "Deaktivieren" aus um IP Adressen nicht automatisch zu anonymisieren.
 * **IP Adressen anonymisieren**<br>Über den Button kannst du alle bereits gespeicherten IP Adressen anonymisieren. Dabei wird die Einstellung von **Automatisch anonymisieren** beachtet. Um alle bisher gespeicherten IP Adressen zu anonymisieren wähle (0 Tage) aus.
 
+Um IP Adressen nach einer bestimmten Zeit zu anonymisieren stelle **IP Adressen anonymisieren** auf **Nicht anonymisieren** um grundsätzlich IP Adressen nicht zu anonymisieren. Wähle bei **Automatisch anonymisieren** einen Zeitraum aus nach dem die IP Adressen dann anonymisiert werden sollen.
+
 ## Daten Download
 [[/images/settings/download.png|Daten Download]]
