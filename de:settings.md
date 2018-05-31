@@ -17,6 +17,7 @@ Im Administrationsbereich kann man unter **Erweiterungen -> Privacy protection -
     - **Nicht anonymisieren**<br>IP Adressen werden nicht anonymisiert
     - **Auf 127.0.0.1 setzen**<br>Alle IP Adressen werden auf _127.0.0.1_ gesetzt. Dabei verwenden alle Besucher die selbe IP Adresse was bei manchen Extensions zu Problemen führen kann.
     - **Hash verwenden**<br>Es wird ein Hash aus verschiedenen Browserdaten erstellt und statt der IP Adresse verwendet. So kann man jeden Besucher eindeutig identifizieren aber speichert keine IP Adressen der Besucher.
+    - **Letzten teil anonymisieren**<br>Der letzte Teil der IP Adresse wird auf XXX umgewandelt so, dass die komplette IP-Adresse nicht gespeichert wird.
 * **Automatisch anonymisieren**<br>Hier kann eine Zeit eingestellt werden nach der IP Adressen automatisch anonymisiert werden. Wähle "Deaktivieren" aus um IP Adressen nicht automatisch zu anonymisieren.
 * **IP Adressen anonymisieren**<br>Über den Button kannst du alle bereits gespeicherten IP Adressen anonymisieren. Dabei wird die Einstellung von **Automatisch anonymisieren** beachtet. Um alle bisher gespeicherten IP Adressen zu anonymisieren wähle (0 Tage) aus.
 
